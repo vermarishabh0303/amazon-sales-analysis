@@ -1,0 +1,31 @@
+product_id,product_name,price,cogs,category_id
+1,Smartphone X12,24999,16000,1
+2,Wireless Earbuds Pro,3999,1800,1
+3,"LED Smart TV 43""",32999,22000,1
+4,Laptop UltraBook,54999,38000,1
+5,USB-C Hub 7-in-1,1499,600,1
+6,Bluetooth Speaker,2499,1000,1
+7,Men's Cotton Kurta,799,320,2
+8,Women's Saree Silk,2199,900,2
+9,Running Shoes,3299,1400,2
+10,Denim Jeans,1599,650,2
+11,Winter Jacket,4499,1900,2
+12,Python Programming,599,150,3
+13,Data Science Handbook,799,200,3
+14,SQL Mastery,499,130,3
+15,Business Analytics,699,180,3
+16,Air Fryer 4L,3499,1500,4
+17,Non-Stick Cookware Set,2799,1100,4
+18,Robot Vacuum,8999,4500,4
+19,Water Purifier RO,12999,6000,4
+20,Yoga Mat,999,380,5
+21,Cricket Bat SS,2299,950,5
+22,Badminton Racket,1299,520,5
+23,Protein Powder 1kg,1899,800,6
+24,Face Serum Vitamin C,899,300,6
+25,Hair Dryer,1599,650,6
+26,LEGO City Set,3999,1700,7
+27,Remote Control Car,1299,520,7
+28,Basmati Rice 5kg,549,220,8
+29,Cooking Oil 5L,699,280,8
+30,Car Dash Cam,4499,2000,9
